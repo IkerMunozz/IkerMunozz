@@ -39,15 +39,15 @@ I'm looking for projects where AI is used to solve real problems — not just as
 
 **Full Stack App with AI**  
 End-to-end application built with Spring Boot (backend), React (frontend), YOLOv8 (computer vision), and Docker.  
-[View repository](#)
+[View repository](https://github.com/IkerMunozz/TFC)
 
 **Traffic Analysis System**  
 Traffic data prediction and visualization using Machine Learning models.  
-[View repository](#)
+[View repository](https://github.com/IkerMunozz/Modelo_AnalisisTrafico)
 
 **NLP Conversation Generator**  
 Text generation with AI and natural language processing.  
-[View repository](#)
+[View repository](https://github.com/IkerMunozz/Conversaciones_Sinteticas)
 
 ---
 
