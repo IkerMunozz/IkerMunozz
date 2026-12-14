@@ -62,6 +62,7 @@ Developed detection models for people, fire, and vehicles. Built a predictive sy
 
 - AWS Cloud Foundations
 - AWS Data Engineering
+- AWS Certified Cloud Practitioner
 
 ---
 
